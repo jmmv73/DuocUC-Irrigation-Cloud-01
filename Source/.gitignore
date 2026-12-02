@@ -1,6 +1,0 @@
-.env
-generated/
-__pycache__/
-*.pyc
-.venv/
-arduino/**/secrets.h
